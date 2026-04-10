@@ -1,0 +1,67 @@
+/* Page background */
+body {
+  background-color: #e9f0f7; /* 🔥 better soft background */
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+/* Main box */
+.container {
+  width: 500px;
+  margin: 40px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); /* 🔥 added shadow */
+}
+
+/* Input section */
+.input-section {
+  display: flex;
+  gap: 10px;
+}
+
+.input-section input {
+  flex: 1;
+  padding: 8px;
+}
+
+/* Add/Update button */
+.input-section button {
+  padding: 8px 12px;
+  background-color: #007bff; /* 🔥 better blue */
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+/* User list */
+.user-item {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  padding: 8px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Buttons */
+.user-actions button {
+  padding: 5px 10px;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+/* Delete button */
+.user-actions button:first-child {
+  background-color: #dc3545; /* 🔥 better red */
+  color: white;
+}
+
+/* Edit button */
+.user-actions button:last-child {
+  background-color: #28a745; /* 🔥 better green */
+  color: white;
+  margin-left: 5px;
+}
